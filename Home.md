@@ -1,6 +1,7 @@
 Final Year Project 2 - Content Based Image Retrieval App
 
 **Week 2**
+
 Found new Java open source Library for CBIR called LIRE
 - it contains many feature extraction method
 - use Apache Lucene for Search
